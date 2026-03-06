@@ -1,0 +1,68 @@
+# ============================================================
+# PYTHON
+# ============================================================
+# Compiled Python files — auto-generated, no need to push
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual environment folders — these are huge, never push
+venv/
+env/
+.env/
+.venv/
+
+# ============================================================
+# JUPYTER NOTEBOOKS checkpoints
+# ============================================================
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# ============================================================
+# DATA FILES — usually too large for GitHub
+# ============================================================
+*.csv
+*.xlsx
+*.xls
+*.json
+*.parquet
+*.pkl
+*.h5
+
+# ============================================================
+# ML MODEL FILES — can be gigabytes in size
+# ============================================================
+*.model
+*.pt        # PyTorch models
+*.pth       # PyTorch checkpoints
+*.ckpt      # TensorFlow checkpoints
+saved_models/
+
+# ============================================================
+# GENERATED OUTPUT FILES
+# ============================================================
+*.png       # chart images we generate
+*.jpg
+*.jpeg
+*.pdf
+
+# ============================================================
+# VS CODE SETTINGS — personal editor settings, don't push
+# ============================================================
+.vscode/
+
+# ============================================================
+# OS FILES — Windows/Mac system files
+# ============================================================
+.DS_Store       # Mac
+Thumbs.db       # Windows
+desktop.ini     # Windows
+
+# ============================================================
+# ENVIRONMENT VARIABLES — API keys, secrets, NEVER push these!
+# ============================================================
+.env
+*.env
+secrets.py
+config.py
